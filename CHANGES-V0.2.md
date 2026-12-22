@@ -2,6 +2,10 @@
 
 Status: ERC/DRC checked, not yet fabricated or tested.
 
+![Board dropping into the case and the lid closing](images/case_assembly.gif)
+
+More renders are in `images/`. The WAGO, USB-C, inductor and buttons in them are simplified models.
+
 ## Fixes
 
 | V0.1 problem | V0.2 |
