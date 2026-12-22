@@ -106,5 +106,5 @@ Check polarity and pin 1 in the JLCPCB placement preview, especially D5-D7, C7 a
 
 ## Known check results
 
-- DRC: 0 unconnected, 0 schematic mismatches, 6 errors. Four are hole clearance inside the USB-C footprint, the same as V0.1. Two are thermal spokes on J5.9 and J10.3, which also connect to the inner ground plane.
+- DRC: 0 unconnected, 0 schematic mismatches, 2 errors. Both are thermal spokes on J5.9 and J10.3, which also connect to the inner ground plane.
 - ERC: the same 3 `power_pin_not_driven` errors as V0.1.
