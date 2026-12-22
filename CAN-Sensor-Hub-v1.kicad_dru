@@ -1,0 +1,44 @@
+(version 1)
+# JLCPCB limits, rigid FR4, 4 layers, 1 oz outer copper, green mask, routed outline.
+# Source: JLCPCB capability figures (https://jlcpcb.com/capabilities/pcb-capabilities) as quoted in search
+# results, December 2026. The page itself was not opened, so recheck it before ordering.
+# The 0.3 mm inner-layer rule is a conservative choice, not a confirmed JLCPCB figure.
+# KiCad board setup holds the general minimums; this file adds the per-feature ones.
+# Where JLCPCB pages disagree, the stricter current value is used.
+
+(rule "JLC via hole to track 0.2"
+	(condition "A.Type == 'Via' && A.Net != B.Net")
+	(constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC NPTH to copper 0.2"
+	(condition "A.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC PTH hole to copper 0.28 outer"
+	(layer outer)
+	(condition "A.Pad_Type == 'Through-hole' && A.Net != B.Net")
+	(constraint hole_clearance (min 0.28mm)))
+
+(rule "JLC PTH hole to copper 0.3 inner"
+	(layer inner)
+	(condition "A.Pad_Type == 'Through-hole' && A.Net != B.Net")
+	(constraint hole_clearance (min 0.3mm)))
+
+(rule "JLC component hole ring 0.15 min, 0.2 preferred"
+	(condition "A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.15mm) (opt 0.2mm)))
+
+(rule "JLC component hole to hole 0.45"
+	(condition "A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.5mm && B.Hole_Size_X > 0.5mm")
+	(constraint hole_to_hole (min 0.45mm)))
+
+(rule "JLC silkscreen text"
+	(layer "?.Silkscreen")
+	(condition "A.Type == 'Text'")
+	(constraint text_height (min 0.8mm))
+	(constraint text_thickness (min 0.15mm)))
+
+(rule "JLC silkscreen to pad 0.15"
+	(severity warning)
+	(condition "A.Type == 'Pad' && B.Layer == '?.Silkscreen'")
+	(constraint silk_clearance (min 0.15mm)))
