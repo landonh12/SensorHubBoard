@@ -1,12 +1,12 @@
-### Footprint positions - created on 2026-12-22T04:41:09+0000 ###
+### Footprint positions - created on 2026-12-22T04:56:18+0000 ###
 ### Printed by KiCad version 9.0.6
 ## Unit = mm, Angle = deg.
 ## Side : top
 # Ref     Val                          Package                                                PosX       PosY       Rot  Side
-C1        10pF                         C_0402_1005Metric                                  115.9750   -84.5550    0.0000  top
-C2        10pF                         C_0402_1005Metric                                  113.9250   -84.5550    0.0000  top
-C3        2pF                          C_0402_1005Metric                                  113.3250   -78.4050    0.0000  top
-C4        2pF                          C_0402_1005Metric                                  113.3250   -76.2050    0.0000  top
+C1        10pF                         C_0402_1005Metric                                  113.0500   -82.9100  -90.0000  top
+C2        10pF                         C_0402_1005Metric                                  113.0500   -81.0800   90.0000  top
+C3        2pF                          C_0402_1005Metric                                  113.3250   -78.4050  180.0000  top
+C4        2pF                          C_0402_1005Metric                                  113.3250   -76.2050  180.0000  top
 C5        0.1uF                        C_0402_1005Metric                                  119.5550   -95.7750    0.0000  top
 C6        10nF                         C_0402_1005Metric                                  110.3950   -86.6950  180.0000  top
 C7        220uF                        CP_EIA-3528-21_Kemet-B                             102.6050   -93.0450   90.0000  top
@@ -70,6 +70,6 @@ U3        TPD4E05U06DQA                USON-10_2.5x1.0mm_P0.5mm                 
 U4        AZ1117-3.3                   SOT-223-3_TabPin2                                  104.6650   -99.2950  180.0000  top
 U5        W25Q128JVS                   SOIC-8_5.3x5.3mm_P1.27mm                           129.6950   -92.8450  180.0000  top
 U7        STM32F765VGTx                LQFP-100_14x14mm_P0.5mm                            125.8850   -80.7650    0.0000  top
-X1        8MHz                         Crystal_SMD_3225-2Pin_3.2x2.5mm                    115.4650   -81.9950  -90.0000  top
+X1        8MHz                         Crystal_SMD_3225-2Pin_3.2x2.5mm                    115.3150   -81.9950  -90.0000  top
 X2        32.768KHz                    Crystal_SMD_3215-2Pin_3.2x1.5mm                    115.5650   -77.7450  -90.0000  top
 ## End

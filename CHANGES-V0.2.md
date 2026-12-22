@@ -37,12 +37,18 @@ U7 is now STM32F765VGT6 (LCSC C435845) instead of STM32F722VET6 (C132372). The L
 
 PA9 is USART1_TX, so disable USB VBUS sensing.
 
+If firmware uses the 32.768 kHz crystal (LSE), set its drive to medium-high or high. By AN2867's formula, X2 (70 k ESR, 6 pF) is beyond the lowest drive setting.
+
 ## Board
 
 - 44.5 x 43 mm (V0.1: 56.75 x 52.6 mm overall), 4 layers. Every part is on the front; test pads and pin labels are on the back.
 - JLCPCB places all SMT parts. Solder by hand: J12 (WAGO), J9/J10 (DIO), J11 (UART), J5 (SWD).
 - Connector edges: I2C1 and I2C2 on the bottom, I2C3 and both DIO headers on the right, WAGO and USB-C on the top.
 - The two 2.7 mm holes only locate the board on the case pegs. They are not screw holes.
+
+## Crystals
+
+Each crystal's two load capacitors sit next to it with matched traces: 2.4 mm each for X1, 1.9 and 2.0 mm for X2. All crystal routing is on the front with no vias, over the In1 ground plane.
 
 ## JLCPCB design rules
 
